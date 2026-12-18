@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beranda | Jelajah Babel</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- EDIT 01 • Navigasi. Jika nama menu berubah, samakan pada kelima HTML. -->
+    <header>
+      <nav class="navbar navbar-expand-lg container py-3" aria-label="Menu utama">
+         <!-- LOGO NAVBAR -->
+        <a class="navbar-brand" href="index.html">
+           <img src="assets/images/logo.png" alt="Logo Jelajah Babel"
+              width="60"
+              height="60">
+            Jelajah Babel
+        </a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Buka menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto gap-2">
+            <a class="nav-link" aria-current="page" href="index.html">Beranda</a>
+            <a class="nav-link" href="destinasi.html">Destinasi Wisata</a>
+            <a class="nav-link" href="paket.html">Paket &amp; Estimasi</a>
+            <a class="nav-link" href="reservasi.html">Reservasi</a>
+            <a class="nav-link" href="kontak.html">Kontak &amp; FAQ</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <!-- EDIT 02 • Ganti foto di data.js dan teks slide di sini. Hanya slide pertama memakai active. -->
+      <section id="unggulan" class="carousel slide" aria-label="Destinasi unggulan">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/images/tanjung tinggi 1.jpeg" alt="Pantai Tanjung Tinggi" />
+            <div class="carousel-caption">
+              <span>01 / 03 &nbsp; · &nbsp; Belitung</span>
+              <h2>Pantai Tanjung Tinggi</h2>
+              <p>Susuri pantai di antara batu granit raksasa.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/pulau lengkuas 4.jpeg" alt="Pulau Lengkuas" />
+            <div class="carousel-caption">
+              <span>02 / 03 &nbsp; · &nbsp; Belitung</span>
+              <h2>Pulau Lengkuas</h2>
+              <p>Kenali pulau kecil dengan mercusuar di tepi laut.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images/pantai parai tenggiri 2.jpeg" alt="Pantai Parai Tenggiri" />
+            <div class="carousel-caption">
+              <span>03 / 03 &nbsp; · &nbsp; Sungailiat, Bangka</span>
+              <h2>Pantai Parai Tenggiri</h2>
+              <p>Nikmati garis pantai berpasir putih di Sungailiat.</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#unggulan"
+          data-bs-slide="prev"
+          aria-label="Sebelumnya"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#unggulan"
+          data-bs-slide="next"
+          aria-label="Berikutnya"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </section>
+      <!-- EDIT 03 • Pengantar beranda dan tombol -->
+      <section class="text-center intro">
+        <h1>Jelajahi pesona Bangka Belitung</h1>
+        <p>
+          Dari pantai granit hingga jejak sejarah timah. Pilih perjalanan dua sampai empat hari dan
+          hitung biaya untuk rombonganmu.
+        </p>
+        <a class="btn btn-primary" href="paket.html">Bandingkan paket →</a>
+      </section>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <article class="panel h-100">
+            <small>01</small>
+            <h2>Pilih destinasi</h2>
+            <p>Temukan pantai, pulau, dan wisata budaya.</p>
+            <a href="destinasi.html">Lihat destinasi →</a>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="panel h-100">
+            <small>02</small>
+            <h2>Hitung biaya</h2>
+            <p>Bandingkan harga dan pilih layanan tambahan.</p>
+            <a href="paket.html">Coba estimator →</a>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="panel h-100">
+            <small>03</small>
+            <h2>Rencanakan perjalanan</h2>
+            <p>Tentukan tanggal dan periksa data peserta.</p>
+            <a href="reservasi.html">Isi reservasi →</a>
+          </article>
+        </div>
+      </div>
+    </main>
+    <!-- EDIT 06 • Identitas kelompok. Samakan di semua halaman. -->
+    <footer class="footer-babel">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- EDIT 06A • Logo, pengantar dan media sosial -->
+          <div class="col-md-5">
+            <a href="index.html" class="merek">
+                  <img src="assets/images/logo.png" alt="Logo Jelajah Babel"
+                    width="60"
+                    height="60">
+                  JELAJAH BABEL
+            </a>
+            <p>Temukan keindahan pantai, pulau, dan budaya Bangka Belitung dalam satu perjalanan.</p>
+            <!-- Atur kontak dan media sosial di data.js -->
+            <div class="sosial">
+              <span id="instagram" title="Instagram belum tersedia">
+                <svg viewBox="0 0 24 24" aria-label="Instagram" role="img">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/>
+                </svg>
+              </span>
+              <span id="tiktok" title="TikTok belum tersedia">
+                <svg viewBox="0 0 24 24" aria-label="TikTok" role="img">
+                  <path d="M14 3v13a5 5 0 1 1-5-5M14 3q1 6 7 6" stroke-width="3.5"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <!-- EDIT 06B • Navigasi -->
+          <nav class="col-sm-5 col-md-3" aria-label="Navigasi footer">
+            <h2>Navigasi</h2>
+            <a href="index.html">Beranda</a>
+            <a href="destinasi.html">Destinasi Wisata</a>
+            <a href="paket.html">Paket &amp; Estimasi</a>
+            <a href="reservasi.html">Reservasi</a>
+            <a href="kontak.html">Kontak &amp; FAQ</a>
+          </nav>
+          <!-- EDIT 06C • Isi kontak di data.js -->
+          <div class="col-sm-7 col-md-4">
+            <h2>Hubungi Kami</h2>
+            <div class="kontak-babel">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 20l1-5a9 9 0 1 1 4 4z"/>
+                <path d="M8 7q1 7 9 9" stroke-width="3"/>
+              </svg>
+              <div><strong>WhatsApp</strong><br><span class="nomor-wa">Belum tersedia</span></div>
+            </div>
+            <div class="kontak-babel">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <path d="M3 6l9 7 9-7"/>
+              </svg>
+              <div><strong>Email</strong><br><span class="alamat-email">Belum tersedia</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- EDIT 06D • Identitas kelompok -->
+        <div class="hak-cipta">
+          <span>© 2026 Jelajah Babel</span>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

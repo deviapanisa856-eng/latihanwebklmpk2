@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paket &amp; Estimasi | Jelajah Babel</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- EDIT 01 • Navigasi. Jika nama menu berubah, samakan pada kelima HTML. -->
+    <header>
+      <nav class="navbar navbar-expand-lg container py-3" aria-label="Menu utama">
+         <!-- LOGO NAVBAR -->
+        <a class="navbar-brand" href="index.html">
+           <img src="assets/images/logo.png" alt="Logo Jelajah Babel"
+              width="60"
+              height="60">
+            Jelajah Babel
+        </a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Buka menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto gap-2">
+            <a class="nav-link" href="index.html">Beranda</a>
+            <a class="nav-link" href="destinasi.html">Destinasi Wisata</a>
+            <a class="nav-link" aria-current="page" href="paket.html">Paket &amp; Estimasi</a>
+            <a class="nav-link" href="reservasi.html">Reservasi</a>
+            <a class="nav-link" href="kontak.html">Kontak &amp; FAQ</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="judul">
+        <h1>Paket &amp; Estimasi</h1>
+        <p>Bandingkan tiga pilihan perjalanan dan hitung biaya rombonganmu.</p>
+      </div>
+      <!-- F2 • Baris tabel dihitung di renderPerbandinganPaket() -->
+      <h2>Bandingkan paket</h2>
+      <div class="table-responsive">
+        <table class="table align-middle">
+          <thead>
+            <tr>
+              <th>Paket</th>
+              <th>Durasi</th>
+              <th>Harga/orang</th>
+              <th>Kuota</th>
+              <th>Harga/hari</th>
+            </tr>
+          </thead>
+          <tbody id="tabel"></tbody>
+        </table>
+      </div>
+      <div class="row g-4 mt-1">
+        <section class="col-lg-6">
+          <h2>Rencana perjalanan</h2>
+          <!-- EDIT • Kegiatan per hari ada di data.js -->
+          <div id="jadwal" aria-live="polite"></div>
+          <p class="note">
+            Diskon biaya paket sebesar 10% untuk 5–9 peserta dan 15% mulai 10 peserta, sesuai kuota.
+            Layanan tambahan dihitung terpisah.
+          </p>
+        </section>
+        <section class="col-lg-6">
+          <div class="panel">
+            <h2>Estimator biaya</h2>
+            <form novalidate onsubmit="hitungEstimasi(); return false;">
+              <label for="pilihan">Paket wisata</label>
+              <select class="form-select" id="pilihan" onchange="ubahPaket()">
+                <option value="">Pilih paket</option>
+              </select>
+              <small id="pesanpilihan" class="text-danger"></small>
+              <label for="jumlah">Jumlah peserta</label>
+              <input
+                class="form-control"
+                id="jumlah"
+                type="number"
+                min="1"
+                step="1"
+                value="1"
+                oninput="hapusHasil()"
+              />
+              <small id="batas"></small>
+              <small id="pesanjumlah" class="text-danger"></small>
+              <fieldset class="mt-3">
+                <legend class="fs-6 fw-bold">Layanan tambahan (opsional)</legend>
+                <div id="layanan" onchange="hapusHasil()"></div>
+              </fieldset>
+              <button class="btn btn-primary w-100 mt-3">Hitung estimasi</button>
+            </form>
+            <div id="hasil" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- EDIT 06 • Identitas kelompok. Samakan di semua halaman. -->
+    <footer class="footer-babel">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- EDIT 06A • Logo, pengantar dan media sosial -->
+          <div class="col-md-5">
+              <a href="index.html" class="merek">
+                  <img src="assets/images/logo.png" alt="Logo Jelajah Babel"
+                    width="60"
+                    height="60">
+                JELAJAH BABEL
+              </a>
+            <p>Temukan keindahan pantai, pulau, dan budaya Bangka Belitung dalam satu perjalanan.</p>
+            <!-- Atur kontak dan media sosial di data.js -->
+            <div class="sosial">
+              <span id="instagram" title="Instagram belum tersedia">
+                <svg viewBox="0 0 24 24" aria-label="Instagram" role="img">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/>
+                </svg>
+              </span>
+              <span id="tiktok" title="TikTok belum tersedia">
+                <svg viewBox="0 0 24 24" aria-label="TikTok" role="img">
+                  <path d="M14 3v13a5 5 0 1 1-5-5M14 3q1 6 7 6" stroke-width="3.5"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <!-- EDIT 06B • Navigasi -->
+          <nav class="col-sm-5 col-md-3" aria-label="Navigasi footer">
+            <h2>Navigasi</h2>
+            <a href="index.html">Beranda</a>
+            <a href="destinasi.html">Destinasi Wisata</a>
+            <a href="paket.html">Paket &amp; Estimasi</a>
+            <a href="reservasi.html">Reservasi</a>
+            <a href="kontak.html">Kontak &amp; FAQ</a>
+          </nav>
+          <!-- EDIT 06C • Isi kontak di data.js -->
+          <div class="col-sm-7 col-md-4">
+            <h2>Hubungi Kami</h2>
+            <div class="kontak-babel">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 20l1-5a9 9 0 1 1 4 4z"/>
+                <path d="M8 7q1 7 9 9" stroke-width="3"/>
+              </svg>
+              <div><strong>WhatsApp</strong><br><span class="nomor-wa">Belum tersedia</span></div>
+            </div>
+            <div class="kontak-babel">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <path d="M3 6l9 7 9-7"/>
+              </svg>
+              <div><strong>Email</strong><br><span class="alamat-email">Belum tersedia</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- EDIT 06D • Identitas kelompok -->
+        <div class="hak-cipta">
+          <span>© 2026 Jelajah Babel</span>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,498 @@
+/* == 1. TAMPILAN UMUM SELURUH WEBSITE == */
+
+/* Mengatur tampilan dasar seluruh halaman */
+body {
+  color: #17324d;                 
+  background: white;              
+  font-family: Arial, sans-serif; 
+  display: flex;                  
+  flex-direction: column;         
+  min-height: 100vh;              
+}
+
+/* Mengatur area konten utama website */
+main {
+  flex: 1;                        
+  padding-bottom: 55px;           
+}
+
+/* Mengatur judul utama, subjudul, dan nama website */
+h1,
+h2,
+.navbar-brand {
+  font-weight: 800;               
+  letter-spacing: -0.035em;      
+}
+
+/* Mengatur ukuran judul utama setiap halaman */
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.65rem);
+}
+
+/* Mengatur ukuran subjudul */
+h2 {
+  font-size: 1.35rem;
+}
+
+/* Mengatur warna dan ketebalan link serta teks kecil */
+a,
+small {
+  color: #066c78;
+  font-weight: bold;
+}
+
+/* Mengatur jarak antarbaris dalam paragraf */
+p {
+  line-height: 1.65;
+}
+/* == 2. NAVBAR / MENU NAVIGASI ATAS == */
+
+/* Mengatur tulisan nama Jelajah Babel di navbar */
+.navbar-brand {
+  color: #17324d;                 
+  font-size: 1.45rem;             
+}
+
+/* Mengatur logo di bagian atas website */
+.navbar-brand img {
+  width: 60px;                    
+  height: 60px;                   
+  border-radius: 50%;             
+  object-fit: contain;           
+  vertical-align: middle;        
+}
+
+/* Mengatur tulisan menu navigasi */
+.nav-link {
+  font-weight: bold;              
+  font-size: 0.93rem;          
+  border-radius: 25px;           
+  padding: 9px 15px !important;   
+  color: #17324d;                
+}
+
+/* Mengatur warna menu aktif dan saat kursor diarahkan */
+/* Juga memengaruhi elemen pasir dan panel kedua setelah intro */
+.nav-link[aria-current],
+.nav-link:hover,
+.pasir,
+.intro + .row > div:nth-child(2) .panel {
+  background: #f4d6a0;            
+}
+/* == 3. TOMBOL / BUTTON WEBSITE == */
+
+/* Mengatur bentuk dasar seluruh tombol dengan class btn */
+.btn {
+  font-weight: bold;              
+  border-radius: 24px;            
+  padding: 10px 20px;             
+}
+
+/* Mengatur warna tombol utama dan kategori yang dipilih */
+.btn-primary,
+.kategori[aria-pressed="true"] {
+  background: #087e8b;            
+  border-color: #087e8b;          
+  color: white;                   
+}
+
+/* Mengatur warna tombol ketika disentuh kursor */
+.btn-primary:hover,
+.kategori:hover {
+  background: #17324d;            
+  color: white;                  
+  border-color: #17324d;          
+}
+/* == 4. BERANDA / SLIDE GAMBAR / CAROUSEL == */
+
+/* Mengatur sudut slide, kartu, panel, dan kotak judul */
+.carousel-inner,
+.card,
+.panel,
+.judul {
+  border-radius: 20px;            
+  overflow: hidden;               
+}
+
+/* Mengatur ukuran gambar slide pada beranda */
+.carousel-item img {
+  width: 100%;                   
+  height: clamp(320px, 36vw, 460px); 
+  object-fit: cover;              
+}
+
+/* Mengatur posisi tulisan dan gradasi pada gambar slide */
+.carousel-caption {
+  left: 0;                        
+  right: 0;                       
+  bottom: 0;                     
+  text-align: left;               
+  padding: 80px 10% 22px;        
+  background: linear-gradient(transparent, rgba(9, 38, 58, 0.98) 80%);
+  /* Efek gradasi gelap agar tulisan mudah dibaca */
+}
+
+/* Mengatur tulisan kecil di dalam slide */
+.carousel-caption span {
+  color: #f4d6a0;                 
+  font-size: 0.83rem;             
+  font-weight: bold;              
+  letter-spacing: 0.09em;        
+}
+
+/* Mengatur judul besar pada gambar slide */
+.carousel-caption h2 {
+  font-size: clamp(1.55rem, 4vw, 2.65rem);
+  margin: 6px 0;                  
+}
+
+/* Mengatur jarak paragraf slide dan kotak judul halaman */
+.carousel-caption p,
+.judul p {
+  margin: 0;
+}
+
+/* Mengatur area tombol panah kanan dan kiri slide */
+.carousel-control-next,
+.carousel-control-prev {
+  width: 9%;                      
+  opacity: 1;                     
+}
+
+/* Mengatur tampilan ikon panah kanan dan kiri */
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+  background-color: #17324d;   
+  border-radius: 50%;            
+  background-size: 55%;           
+}
+/* == 5. DESKRIPSI DAN PANEL INFORMASI == */
+
+/* Mengatur bagian pengantar/deskripsi website */
+.intro {
+  max-width: 670px;               
+  margin: 36px auto;              
+}
+
+/* Mengatur kotak informasi dan kotak judul halaman */
+.panel,
+.judul {
+  padding: 28px;                  
+  background: #eaf6f6;            
+}
+
+/* Mengatur panel informasi berwarna kuning pasir */
+.panel.pasir {
+  background: #f4d6a0;
+}
+
+/* Mengatur jarak judul dalam panel */
+.panel h2 {
+  margin-top: 8px;
+}
+
+/* Mengatur jarak bawah kotak judul halaman */
+.judul {
+  margin-bottom: 28px;
+}
+/* == 6. DESTINASI DAN PAKET WISATA == */
+
+/* Mengatur tombol filter kategori wisata */
+.kategori {
+  border: 1px solid #087e8b;      
+  padding: 6px 16px;              
+}
+
+/* Mengatur kotak kartu destinasi dan paket wisata */
+.card {
+  border: 1px solid #cde0e1;     
+  color: #17324d;                 
+}
+
+/* Mengatur foto destinasi dan paket wisata */
+.card-img-top {
+  width: 100%;                    
+  height: 220px;                  
+  object-fit: cover;              
+  object-position: center;        
+}
+
+/* Mengatur ruang isi kartu wisata */
+.card-body {
+  padding: 22px;
+}
+
+/* Mengatur jarak judul/nama wisata dalam kartu */
+.card h2 {
+  margin: 12px 0 4px;
+}
+
+/* Mengatur label kecil pada kartu atau tabel */
+.badge {
+  background: #f4d6a0;           
+  color: #17324d;                
+}
+/* == 7. TABEL, DAFTAR, DAN CATATAN WISATA == */
+
+/* Mengatur bagian judul kolom tabel */
+.table th {
+  background: #087e8b;            
+  color: white;                   
+}
+
+/* Mengatur jarak isi setiap kolom tabel */
+.table td,
+.table th {
+  padding: 14px;
+}
+
+/* Mengatur warna tulisan isi tabel */
+.table td {
+  color: #17324d;
+}
+
+/* Mengatur kelengkungan sudut pembungkus tabel */
+.table-responsive {
+  border-radius: 14px;
+}
+
+/* Mengatur jarak kiri daftar bernomor */
+ol {
+  padding-left: 22px;
+}
+
+/* Mengatur jarak antaritem daftar */
+li {
+  margin: 16px 0;
+}
+
+/* Mengatur warna dan ketebalan nomor atau simbol daftar */
+li::marker {
+  color: #087e8b;
+  font-weight: bold;
+}
+
+/* Mengatur kotak catatan atau informasi tambahan */
+.note {
+  border-left: 4px solid #f4d6a0; 
+  padding: 12px 18px;           
+  background: #fff8eb;            
+}
+/* == 8. FORMULIR RESERVASI == */
+
+/* Mengatur lebar maksimal area reservasi */
+.reservasi {
+  max-width: 930px;
+}
+
+/* Mengatur tulisan keterangan setiap kolom formulir */
+label {
+  display: block;                 
+  font-weight: bold;              
+  margin: 12px 0 5px;             
+}
+
+/* Mengatur tulisan pilihan layanan tambahan */
+#layanan label {
+  font-size: 0.94rem;             
+  font-weight: normal;            
+}
+
+/* Mengatur warna centang checkbox dan radio button */
+input {
+  accent-color: #087e8b;
+}
+
+/* Mengatur posisi pesan kesalahan pengisian formulir */
+.text-danger {
+  display: block;
+}
+/* == 9. HASIL RESERVASI DAN RINCIAN BIAYA == */
+
+/* Mengatur kotak rincian pemesanan */
+.rincian {
+  background: white;             
+  border: 1px solid #cde0e1;      
+  margin: 16px 0;                 
+  padding: 16px;                  
+  border-radius: 14px;            
+}
+
+/* Mengatur tulisan penting, misalnya total pembayaran */
+.rincian strong {
+  display: block;
+  color: #087e8b;                
+  font-size: 1.35rem;             
+}
+
+/* Mengatur tampilan identitas pemesan */
+#identitas {
+  white-space: pre-line;          
+  overflow-wrap: anywhere;       
+}
+/* == 10. FAQ / PERTANYAAN YANG SERING DIAJUKAN == */
+
+/* Mengatur garis pembatas dan jarak setiap pertanyaan */
+details {
+  border-bottom: 1px solid #cde0e1;
+  padding: 17px 0;
+}
+
+/* Mengatur ketebalan tulisan pertanyaan */
+summary {
+  font-weight: bold;
+}
+
+/* Mengatur jarak jawaban dengan pertanyaan */
+details p {
+  margin: 10px 0 0;
+}
+/* == 11. TAMPILAN RESPONSIF KHUSUS HP == */
+
+@media (max-width: 767px) {
+
+  /* Mengatur jarak dalam panel dan judul pada HP */
+  .panel,
+  .judul {
+    padding: 18px;
+  }
+
+  /* Mengatur ukuran deskripsi slide pada HP */
+  .carousel-caption p {
+    font-size: 0.88rem;
+  }
+
+  /* Mengatur ukuran tombol kategori pada HP */
+  .kategori {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+
+  /* Mengatur ukuran tulisan tabel pada HP */
+  .table {
+    font-size: 0.82rem;
+  }
+
+  /* Mengatur jarak isi tabel pada HP */
+  .table td,
+  .table th {
+    padding: 8px;
+  }
+
+  /* Mengizinkan tulisan label tabel turun baris */
+  .table .badge {
+    white-space: normal;
+  }
+}
+/* == 12. FOOTER / BAGIAN BAWAH WEBSITE == */
+
+/* Mengatur tampilan utama seluruh footer */
+.footer-babel {
+  background: #17324D;            
+  color: #FFFFFF;                 
+  padding: 42px 0 20px;          
+  font-size: 0.93rem;             
+}
+
+/* Mengatur seluruh link di footer */
+.footer-babel a {
+  color: white;                   
+  text-decoration: none;          
+  font-weight: normal;           
+}
+
+/* Mengatur link footer saat diarahkan kursor atau mendapat fokus */
+.footer-babel a:hover,
+.footer-babel a:focus {
+  color: #F4D6A0;                 
+  text-decoration: underline;     
+}
+
+/* Mengatur nama Jelajah Babel di footer */
+.footer-babel .merek {
+  display: inline-flex;          
+  align-items: center;            
+  gap: 10px;                      
+  font-size: 1.2rem;              
+  font-weight: bold;              
+}
+/* Mengatur logo Jelajah Babel di footer */
+.footer-babel .merek img {
+  width: 80px;                   
+  height: 80px;                   
+  border-radius: 50%;             
+  object-fit: contain;            
+}
+
+/* Mengatur paragraf deskripsi di footer */
+.footer-babel p {
+  max-width: 320px;               
+  margin: 12px 0 16px;            
+}
+
+/* Mengatur judul kolom footer seperti Kontak dan Navigasi */
+.footer-babel h2 {
+  font-size: 1.05rem;             
+  margin: 8px 0 14px;            
+  color: #F4D6A0;                
+}
+
+/* Mengatur daftar menu navigasi di footer */
+.footer-babel nav a {
+  display: block;                 
+  width: fit-content;             
+  margin-bottom: 6px;             
+}
+/* == 13. MEDIA SOSIAL DAN KONTAK FOOTER == */
+
+/* Mengatur posisi media sosial dan kontak */
+.footer-babel .sosial,
+.footer-babel .kontak-babel {
+  display: flex;                  
+  align-items: center;            
+  gap: 12px;                      
+  margin-bottom: 14px;           
+  overflow-wrap: anywhere;        
+}
+
+/* Mengatur tampilan ikon media sosial dan kontak */
+.sosial svg,
+.kontak-babel svg {
+  width: 36px;                    
+  height: 36px;                   
+  flex-shrink: 0;                 
+  padding: 8px;                  
+  background: rgba(255,255,255,0.1); 
+  border-radius: 50%;             
+  fill: none;                    
+  stroke: white;                  
+  stroke-width: 2;                
+  stroke-linecap: round;          
+}
+/* == 14. COPYRIGHT / HAK CIPTA == */
+
+.footer-babel .hak-cipta {
+  border-top: 1px solid rgba(255,255,255,0.22);
+  /* Garis pembatas atas hak cipta */
+
+  padding-top: 18px;              
+  margin-top: 26px;               
+  display: flex;                  
+  justify-content: space-between; 
+  flex-wrap: wrap;                
+  gap: 8px;                      
+  font-size: 0.83rem;            
+}
+
+/* Mengatur tulisan email dan nomor WhatsApp agar tidak keluar batas */
+.alamat-email,
+.nomor-wa {
+  overflow-wrap: anywhere;
+}
+
+/* Mengatur warna latar ikon media sosial saat terkena kursor */
+.footer-babel .sosial a:hover svg {
+  background-color: #087E8B;
+}
+
+
